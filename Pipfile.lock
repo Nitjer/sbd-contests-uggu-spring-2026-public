@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "70138b1095a37cdd0559d06d643d9c6461a7c29919f7c936956f07ce74c5405f"
+            "sha256": "01bc09913aa95212f718cf20ce35f130cce403040cb94c75dbfa09ecf8154d7c"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -723,6 +723,15 @@
         }
     },
     "develop": {
+        "autopep8": {
+            "hashes": [
+                "sha256:89440a4f969197b69a995e4ce0661b031f455a9f776d2c5ba3dbd83466931758",
+                "sha256:ce8ad498672c845a0c3de2629c15b635ec2b05ef8177a6e7c91c74f3e9b51128"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.9'",
+            "version": "==2.3.2"
+        },
         "coverage": {
             "extras": [
                 "toml"

@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "package_name": "abu-starting-point",
+  "tests_root": "tests",
+  "python_requirements": "requirements.txt",
+  "source_subdir": "source"
+}

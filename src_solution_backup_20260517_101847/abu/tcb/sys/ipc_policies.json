@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "allows": [
+    {"from": "other", "to": "tcb", "type": "start_mission"},
+    {"from": "other", "to": "tcb", "type": "tick"},
+    {"from": "other", "to": "tcb", "type": "get_status"},
+    {"from": "tcb", "to": "other", "type": "log_event"}
+  ]
+}
